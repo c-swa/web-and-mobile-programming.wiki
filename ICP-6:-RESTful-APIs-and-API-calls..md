@@ -1,4 +1,3 @@
-# ICP 6: RESTful APIs and API calls.
 This page contains the documentation for the assignment. If you're looking for a how to on the page - please visit the repo and view the README [here](https://github.com/c-swa/web-and-mobile-programming/tree/main/ICP%206).
 
 # Assignment Details
