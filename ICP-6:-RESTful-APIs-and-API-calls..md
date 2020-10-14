@@ -7,3 +7,4 @@ The first Web App is _Restaurant Search_, and it's an application that takes an 
 If you search for a Mexican restaurant in Kansas City, you will receive up to 10 results that fit the search criteria. 
 ***
 The second Web App is _Recipe Search_, an application that you give a keyword for a recipe, and it will pull up the top 10 results from the [Edamam](https://edamam.com/) API. The application displays a few nutrient data points for each recipe, as well as the serving size. Moreover- if you click on the title of each recipe, it will take you to the Edamam page for the recipe allowing you to get more in depth information, as well as the recipe itself. 
+## Screen Shots for each:
