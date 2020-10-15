@@ -15,3 +15,12 @@ The display of the web app show the application with a search for Mexican Restau
 Source code from the application for the main backend framework.
 ![Source HTML to display the backend data.](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP%206/Restaurant-Search/Documentation/Code_HTML.png)
 HTML above shows the data received by the backend code.
+
+
+### Recipe Search
+![Recipe Search App with a search for Cake recipes.](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP%206/Recipe-Search/Documentation/WebApp.png)
+I search for Cake Recipes using the Recipe Search App I built.
+![Source code for the backend API calls and to hold the array of items you search.](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP%206/Recipe-Search/Documentation/SRC_TypeScript.png)
+Source code for the backend API calls and to hold the array of items you search.
+![HTML to show the data.](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP%206/Recipe-Search/Documentation/SRC_HTML.png)
+Source HTML for the front end to show the data pulled from the API.
