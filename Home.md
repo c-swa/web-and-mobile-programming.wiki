@@ -12,5 +12,5 @@ Please click on the link for the specific ICP you wish to visit.
 3. ICP:
 4. ICP:
 5. ICP:
-6. ICP: Angular and API calls. 
+6. [ICP: APIs and API calls - Assignment 6.](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-6:-RESTful-APIs-and-API-calls.) 
 7. ICP:
