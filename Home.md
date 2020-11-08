@@ -12,6 +12,6 @@ Please click on the link for the specific ICP you wish to visit.
 3. ICP:
 4. ICP:
 5. ICP:
-6. [ICP: APIs and API calls - Assignment 6.](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-6:-RESTful-APIs-and-API-calls.) 
+6. [ICP: APIs and API calls - Web Assignment 6.](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-6:-RESTful-APIs-and-API-calls.) 
 7. ICP: MEAN Stack - Library Management System
-8. ICP: Simple Android Login Application
+8. [ICP: Simple Android Login Application - Mobile Assignment 1.](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-8:-Intro-to-Android-Apps)
