@@ -7,6 +7,7 @@ This project is mostly about making an application that can use Google's voice i
 The end user doesn't see the text they generate outside of the Voice Recording Intent- as it is purely processed by the application. But it does exist in the backend, and essentially the app just searches the content of the response and answers appropriately.
 
 2. Text-to-Speech
+
 Given the answers that are provided, the application will verbally provide a response in addition to writing out a response on the front page of the application.
 
 # Details
@@ -14,6 +15,7 @@ This application is _extremely_ simple, and was very easy to build. The only dif
 
 # Video
 Below is a video explanation of how the code works, and an example run of the application.
+
 [Find the video here.](https://www.youtube.com/watch?v=AK_DCB7CJ6U&feature=youtu.be)
 
 # Screenshots
