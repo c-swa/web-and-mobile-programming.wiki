@@ -18,3 +18,8 @@ Below is the source code of what I wrote.
 ![onActivityResult()](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-13/code_1.png)
 ![End of onActivityResult() and getCurrentTime()](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-13/code_2.png)
 ![onCreate() method](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-13/code_3.png)
+---
+Screenshots of the code running.
+
+![Fully explained application.](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-13/Screenshot_20201203-224902.png)
+![Another example of the application.](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-13/Screenshot_20201203-224813.png)
