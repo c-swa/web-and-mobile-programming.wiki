@@ -14,7 +14,7 @@ This application is _extremely_ simple, and was very easy to build. The only dif
 
 # Video
 Below is a video explanation of how the code works, and an example run of the application.
-![](https://www.youtube.com/watch?v=AK_DCB7CJ6U&feature=youtu.be)
+![Find the video here.](https://www.youtube.com/watch?v=AK_DCB7CJ6U&feature=youtu.be)
 
 # Screenshots
 Below is the source code of what I wrote.
