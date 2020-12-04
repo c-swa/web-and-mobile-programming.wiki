@@ -12,6 +12,10 @@ Given the answers that are provided, the application will verbally provide a res
 # Details
 This application is _extremely_ simple, and was very easy to build. The only difficult part I had trouble designing, was finding the appropriate place to put the app's logic. I found that the _onActivityRequest()_ function was the current best spot to place it. However, in future iterations, a separate method with the function built in would be better.
 
+# Video
+Below is a video explanation of how the code works, and an example run of the application.
+![](https://www.youtube.com/watch?v=AK_DCB7CJ6U&feature=youtu.be)
+
 # Screenshots
 Below is the source code of what I wrote.
 
