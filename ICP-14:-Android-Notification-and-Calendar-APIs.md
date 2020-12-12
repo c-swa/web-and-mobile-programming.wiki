@@ -24,7 +24,9 @@ Below is the source code that I created.
 
 The first Screenshot is that of the `onCreate()` method. It contains most of the setup and the `listeners` for the application.
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-14/Documentation/onCreate.png)
+
 The second screenshot is of the `createEvent()` method, where when the button is pressed, it will pull the data from the calendar. 
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-14/Documentation/createEvent.png)
+
 The third screenshot is of the XML of the UI, where the design of the application is setup.
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-14/Documentation/linearLayout.png)
