@@ -16,8 +16,8 @@ This application was very simple, and was quite easy to build. The only difficul
 # Video
 Below is a video that contains an explanation of how the code works, and an example run of the application.
 
-[Find the video here.](https://youtube.com/)
-(currently doesn't contain any link)
+[Find the video here.](https://www.youtube.com/watch?v=Tsjo7F4n8_c)
+
 
 # Screenshots
 Below is the source code that I created.
