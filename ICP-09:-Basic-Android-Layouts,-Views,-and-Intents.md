@@ -7,6 +7,7 @@ This application was quite simple. There are two screens (Layouts/Views) that I 
 The last view, isn't a separate layout, as the intent navigates the user towards the email app of their choice, enabling them to "place" their order. 
 
 ## Video
+You can watch the video [here](https://youtu.be/RIb5bq2J7d8)
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/mainpage.png)
