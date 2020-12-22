@@ -26,4 +26,4 @@ Source code for the backend API calls and to hold the array of items you search.
 Source HTML for the front end to show the data pulled from the API.
 
 # Video Demonstration
-[Find he video here](https://www.youtube.com/watch?v=KU7LWFnu7Xo&feature=youtu.be)
+[Find the video here](https://www.youtube.com/watch?v=KU7LWFnu7Xo&feature=youtu.be)
