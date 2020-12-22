@@ -8,10 +8,15 @@ The last view, isn't a separate layout, as the intent navigates the user towards
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/mainpage.png)
+
 This screenshot depicts how the UI will appear for the main page, upon opening the application.
+
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-09/Documentation/summarypage.png)
+
 This screenshot gives an example of the UI after you make your inputs, and then press the "Summary" button.
+
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/orderpage-email.png)
+
 The last screenshot shows us what the end result of the application is designed to do once you submit your order. (By pressing the "Order" button)
 This is intended to be a type of "receipt" based on what your order is.
 
