@@ -23,3 +23,7 @@ The last screenshot shows us what the end result of the application is designed 
 This is intended to be a type of "receipt" based on what your order is.
 
 ## Code Snippets
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/codesnippet1.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/codesnippet2.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-09/Documentation/codesnippet3.png)
+
