@@ -10,7 +10,7 @@ Please click on the link for the specific ICP you wish to visit.
 1. ICP: Create a GitHub Repository
 2. ICP:
 3. ICP:
-4. ICP:
+4. [ICP: JavaScript and jQuery]()
 5. ICP:
 6. [ICP: APIs and API calls - Web Assignment 6.](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-6:-RESTful-APIs-and-API-calls.) 
 7. ICP: MEAN Stack - Library Management System
