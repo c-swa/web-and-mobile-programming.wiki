@@ -14,6 +14,7 @@ It also has a working countdown timer.
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-05/Documentation/ICP_example_1.png)
 This image of the timer shows how it would appear when it is running.
 And the subsequent image shows how it would appear when you press the **stop** button. 
+![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-05/Documentation/ICP_example_3.png)
 
 # Code
 
