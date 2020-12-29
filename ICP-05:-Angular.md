@@ -17,4 +17,7 @@ And the subsequent image shows how it would appear when you press the **stop** b
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-05/Documentation/ICP_example_3.png)
 
 # Code
-
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-05/Documentation/todo-list-code.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-05/Documentation/todo-list-typescript.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-05/Documentation/timer-code.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-05/Documentation/timer-typescript.png)
