@@ -17,8 +17,10 @@ However, one of these pages has credentials to enter a *Username* and *Password*
 
 # Screenshots
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-08/Mobile_Lesson1/Documentation/Login.png)
+
 The users login with **Admin** and **Admin** as the _Username_ and _Password_. Pressing **Login** will take you to the _Welcome!_ page.
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-08/Mobile_Lesson1/Documentation/Logout.png)
+
 After logging in, the users can then log out of the application.
 
 # Code
