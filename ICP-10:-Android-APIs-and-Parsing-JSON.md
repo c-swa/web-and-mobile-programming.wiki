@@ -24,9 +24,11 @@ You can find the video [here]() once it's uploaded.
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-10/Mobile_Lesson3/Mobile_Lesson3/Documentation/Task_3.png)
 
 The above three screenshots are from the QueryUtils.java.
+
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-10/Mobile_Lesson3/Mobile_Lesson3/Documentation/Task_4.png)
 
 The above screenshot here is from the EarthquakeActivity.java
+
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-10/Mobile_Lesson3/Mobile_Lesson3/Documentation/Task_5.png)
 
 This last screenshots is from the AndroidManifest.XML
