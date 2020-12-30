@@ -17,7 +17,7 @@ Please click on the link for the specific ICP you wish to visit.
 8. [ICP: Simple Android Login Application](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-08:-Intro-to-Android-Apps)
 9. [ICP: Android Layouts, Views, and Intents](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-09:-Basic-Android-Layouts,-Views,-and-Intents)
 10. ICP:
-11. ICP: Android Hardware Android App
+11. [ICP: Android Hardware](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-11:-Android-Hardware)
 12. [ICP: Android (Interacting with Android SQLite)](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-12:-Databases-(SQLite-and-Firebase))
 13. [ICP: Android Speech and Text Interaction](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-13:-Android-Speech-and-Text-Interaction)
 14. [ICP: Android Notification and Calendar APIs](https://github.com/c-swa/web-and-mobile-programming/wiki/ICP-14:-Android-Notification-and-Calendar-APIs)
