@@ -23,7 +23,9 @@ So, with this application, at the *Main* screen, you have three buttons:
 The video hasn't been uploaded just yet, but you can find it [here]() once it's uploaded.
 
 # Screenshots
-## Example
+## Examples
+Below is an assortment of images (all the example screenshots are first, and then the screenshots of the code are at the bottom.) They are full size, because unfortunately GitHub doesn't easily allow resizing of images in Markdown. Sorry.
+
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/MainScreen.png)
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/LocationScreen.png)
 ![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/CameraScreen.png)
