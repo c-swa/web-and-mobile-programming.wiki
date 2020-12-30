@@ -23,4 +23,7 @@ So, with this application, at the *Main* screen, you have three buttons:
 The video hasn't been uploaded just yet, but you can find it [here]() once it's uploaded.
 
 # Screenshots
-
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/AudioRecordingActivity.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/CameraActivity.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/LocationActivity.png)
+![](https://raw.githubusercontent.com/c-swa/web-and-mobile-programming/main/ICP-11/Mobile_Lesson4/Documentation/StorageActivity.png)
