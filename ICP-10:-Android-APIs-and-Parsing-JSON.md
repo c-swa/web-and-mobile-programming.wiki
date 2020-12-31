@@ -11,7 +11,7 @@ Tasks that we are meant to complete to make the app work:
 This application only has one window, the main screen, where it depicts the ten most recent earthquakes. If you select one of the earthquakes, it uses the URL that was retrieved by the API to open a web browser on your device at the specified URL provided.
 
 # Video
-You can find the video [here]() once it's uploaded.
+You can find the video [here](https://youtu.be/QMJZR4Kx6Wc) once it's uploaded.
 
 # Screenshots
 ## Examples
