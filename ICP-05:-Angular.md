@@ -6,6 +6,9 @@ The difficult parts I found were to build a countdown timer itself, (which mathe
 # Application
 There are two parts to the app. The first, and top half contains a _To-Do List_ whilst the bottom half contains a countdown clock. (Ideal for counting down to the end of the semester... haha)
 
+# Video
+You can locate the video explaining the project [here](https://youtu.be/-C4a9XoeGRE)
+
 On the To-Do list, you can any text item by entering text, and then either clicking the "Add Task" button or pressing _Enter_ on your keyboard. Your new task will be added to the list. The options you have on a task element would then be to **mark** it as completed, or **delete** the task.
 # Screenshots
 ![](https://github.com/c-swa/web-and-mobile-programming/blob/main/ICP-05/Documentation/ICP_example_2.png)
