@@ -20,7 +20,7 @@ So, with this application, at the *Main* screen, you have three buttons:
  *Storage* will provide you with a text box, that you can input a String into, save it, and subsequently save it to the phone's storage. After saving to the storage, any new text saved will be appended to the end. 
 
 # Video
-The video hasn't been uploaded just yet, but you can find it [here]() once it's uploaded.
+The video hasn't been uploaded just yet, but you can find it [here](https://youtu.be/2HJIuTBIGPc) once it's uploaded.
 
 # Screenshots
 ## Examples
